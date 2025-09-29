@@ -1,0 +1,102 @@
+# Character sheet for Halbarad, a Ranger of the North, for the game system The One Ring RPG 2nd edition.
+
+title = "The One Ring RPG 2nd Edition"
+
+[character]
+   name = "Halbarad"
+   culture = "Dúnedain of the North"
+   age = 46
+   living_standard = "thing"
+   treasure = "100"
+   blessigs = "None"
+   patron = "None"
+   calling = "Ranger of the North"
+   shdow_path = "None"
+   flaws = "None"
+
+[attributes]
+   [attributes.strength]
+      rating = 5
+      target = 12
+      endurance = 14
+   
+   [attributes.heart]
+      rating = 5
+      taget = 13
+      hope = 14
+   
+   [attributes.wits]
+      rating = 4
+      taget = 14
+      parry = 18
+
+[skills]
+    [skills.strenght]
+         awe = 0
+         athletics = 0
+         awarness = 0
+         hunting = 0
+         song = 0
+         craft = 0
+      [skills.heart]
+         enhearten = 0
+         travel = 3
+         insight = 0
+         healing = 0
+         courtesy = 0
+         battle = 0
+      [skills.wits]
+         persuade = 0
+         stealth = 4
+         scand = 0
+         explore = 0
+         ride = 0
+         lore = 0
+
+[combat_proficiencies]
+   axes = 0
+   bows = 4
+   spears = 0
+   swords = 3
+
+[rewards]
+   valor = 0
+
+[virtues]
+   wisdow = 0
+
+[war_gear]
+   [war_gear.weapons]
+      names = ["Longsword"]
+      damage = [2]
+      injury = [14]
+      load = [1]
+      notes = ["A finely crafted longsword, suitable for both slashing and thrusting."]
+
+   [war_gear.armor]
+      armour = "Leather Armor"
+      protection = 2
+      load = 2
+
+[points]
+   adventure = 10
+   skills = 20
+   followship = 5
+   [points.endurance]
+      current = 22
+      load = 2
+      fatigue = 0
+   [points.hope]
+      current = 14
+      shadow = 0
+      shadow_scars = 0
+
+[conditions]
+   weary = false
+   miserable = false
+   wounded = false
+   injury = ["none"]
+
+[traveling_gear]
+   items = ["bedroll"] 
+
